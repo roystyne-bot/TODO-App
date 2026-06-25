@@ -1,0 +1,15 @@
+.todo-message-container{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    transition: opacity 220ms ease, transform 220ms ease;
+}
+
+.todo-message-container.fade-in{
+    animation: fadeIn 220ms ease-out;
+}
+
+@keyframes fadeIn{
+    from{ opacity: 0; transform: translateY(8px); }
+    to{ opacity: 1; transform: translateY(0); }
+}
